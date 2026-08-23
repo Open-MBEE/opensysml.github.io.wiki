@@ -18,7 +18,7 @@
 * the benefit is that the Systems Engineer can now more freely model top down problems where typing isnt known upfront or perhaps is not relevant or useful. this mirrors languages like matlab and python that are extremely popular with Engineers. SysML retains typing however such that Engineers now have the best of both worlds.
 
 ## 5 - Stereotypes and profiles are replaced by libraries and other language extensions
-*sysml 2 has no support for stereotypes as such. instead it has much richer features focused around wholistic first class language features as part of the more comprehensive expansion of the language.
+* sysml 2 has no support for stereotypes as such. instead it has much richer features focused around wholistic first class language features as part of the more comprehensive expansion of the language.
 * this allows modelers to grow and expand the underlying reusability of models in terms of patterns, vocabularies, templates, frameworks and reusability. 
 
 
