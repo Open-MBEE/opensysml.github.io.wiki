@@ -19,6 +19,27 @@
 * The benefit is that the overall language is much simpler to use and understand.
 
 ```sysml
+
+        part partDef11 : partDef1 {
+            port port1;
+            connection connection1 : connectionDef1 connect partDef11 to port1;
+        }
+        part def partDef1 {
+            port def portDef1;
+        }
+        item itemDef11 : itemDef1;
+        item def itemDef1;
+        attribute attributeDef11 : attributeDef1;
+        attribute def attributeDef1;
+        connection def connectionDef1;
+        end constant ;
+        end constant ;
+        action actionDef11 : actionDef1;
+        action def actionDef1;
+        state stateDef11 : stateDef1;
+        state def stateDef1;
+        calc calc1 : Calc1;
+        calc def Calc1;
 ```
 
 ## 4 — SysML no longer strictly requires a type-first approach to modeling
