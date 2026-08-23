@@ -47,6 +47,40 @@
 * The benefit is that the systems engineer can now more freely model top-down problems where typing is not known upfront, or perhaps is not relevant or useful. This mirrors languages like MATLAB and Python that are extremely popular with engineers. SysML retains typing, however, so engineers now have the best of both worlds.
 
 ```sysml
+
+part p1 {
+            part sub p2 {
+                part sub sub p3;
+            }
+            port port1 {
+                port 'sub port1' {
+                    port 'sub sub port';
+                }
+            }
+        }
+        view 'Lazy Typing' : DS_Views::SymbolicViews::gv;
+        part part1 {
+            port port1;
+            part part2;
+        }
+        connection c2 connect p1.port1.'sub port1'.'sub sub port' to part1.port1;
+        connection c1 connect p1.p2.p3 to part1.part2;
+        connection connection1 {
+            end ;
+            end ;
+            part cnp1 {
+                port port1;
+            }
+            part cnp2 {
+                port port1;
+            }
+            view 'connection' : DS_Views::SymbolicViews::gv;
+            connection connect source to cnp1;
+            connection connect target to cnp2;
+            connection connect cnp1 to cnp2;
+        }
+    }
+
 ```
 
 ## 5 — Stereotypes and profiles are replaced by libraries and other language extensions
