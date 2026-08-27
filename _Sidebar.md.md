@@ -9,3 +9,7 @@
 ---
 
 - 🔗 [OpenMBEE Wiki](https://github.com/Open-MBEE/open-mbee.github.io/wiki)
+- 🌐 [openmbee.org](https://www.openmbee.org/)
+- 🌐 [opensysml.org](https://opensysml.org)
+- 📐 [OMG SysML](https://www.omg.org/sysml/)
+- 🏛️ [INCOSE](https://www.incose.org/)
