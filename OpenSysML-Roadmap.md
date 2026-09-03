@@ -13,3 +13,7 @@ this roadmap looks at OpenSysML runtime roadmap in terms of features and infrast
 
 # Embedded OpenSysML
 - embedded SysML runtime designed to load and run SysML models in an embedded environment 
+
+# IDE Support
+- VS Code
+- Jet Brains
