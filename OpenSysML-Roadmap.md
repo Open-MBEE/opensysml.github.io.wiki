@@ -17,3 +17,6 @@ this roadmap looks at OpenSysML runtime roadmap in terms of features and infrast
 # IDE Support
 - VS Code
 - Jet Brains
+
+# Platforms
+- Linux, Mac, Windows
