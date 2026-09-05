@@ -38,7 +38,7 @@ A curated set of links for anyone learning, adopting, or contributing to **SysML
 
 | Resource | Description |
 |---|---|
-| [SysML v2 Training (sysml.org)](https://sysml.org/sysml-v2/training/) | A roundup of SysML v2 training and certification offerings across providers. |
+
 | [Advent of SysML v2](https://www.youtube.com/playlist?list=PLuceG5piNwHG7KBdo02RDPAkJ-ErbzHe0) | A free, self-paced lesson series (video + hands-on exercises) covering language fundamentals through real-world workflows. |
 | [SysML v2 Introduction](https://www.youtube.com/watch?v=380_fWyAr_o) | Foundational overview presented by Sanford Friedenthal, SST co-lead. |
 
