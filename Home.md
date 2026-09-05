@@ -1,3 +1,4 @@
+![opensysml](https://raw.githubusercontent.com/Open-MBEE/opensysml.github.io/main/graphics/opensysml.jpeg)
 # 📘 OpenSysML Wiki
 
 **A community wiki for the OpenMBEE and OpenSysML ecosystems — documenting, sharing, and improving practices and models for Model-Based Systems Engineering (MBSE) and Digital Engineering.**
